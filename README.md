@@ -22,3 +22,12 @@ You may download, install, and run the official unmodified preview APK for perso
 ## Privacy and credits
 
 Notes and graph processing are local. Exported backup files are not encrypted, and do not contain provider credentials. When you use AI, your chosen provider receives the question and any selected context you approve. Its policies and fees may apply. [Google ML Kit](https://developers.google.com/ml-kit/terms) runs the handwriting recognizer on-device and may collect SDK operational metrics. The APK includes notices for [Graphify](https://github.com/Graphify-Labs/graphify) and [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles); their components retain their original licenses.
+
+
+## Development update: 0.22.0
+
+- JSON backup now preserves study packs, answer versions, layouts, and ink references, and reads earlier backup versions. **Verify a backup file** checks a copy without replacing open notes.
+- Interrupted study builds can resume from validated stages already saved on the device. Force Stop still ends the running job; resume is offered after reopening the app.
+- Study packs have a large-text reader alongside the canvas.
+
+Current and legacy backup round trips, stage recovery, and background notifications passed Android emulator tests. Physical Galaxy checks are pending. This is a development milestone; the separate public APK under Releases is unchanged.
