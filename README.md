@@ -11,7 +11,7 @@
 - Generate and score quizzes; try the wet-enamel, wet-streets, clay and architectural-linework style previews.
 - Local model servers and HTTPS API keys, model selection, response preferences, reported token usage, and notebook backup/restore. ChatGPT-plan sign-in is not included in the closed-source public build.
 
-The signed ARM64 APK will be listed under [Releases](https://github.com/Itzshrvsh/margin-notes/releases). It installs separately from the private development build.
+The latest public download is the signed [0.19.0 ARM64 preview](https://github.com/Itzshrvsh/margin-notes/releases/tag/v0.19.0-preview). It installs separately from the private development build. The development milestones below describe newer work, not features added to that preview APK.
 
 ## Preview license
 
@@ -24,7 +24,20 @@ You may download, install, and run the official unmodified preview APK for perso
 Notes and graph processing are local. Exported backup files are not encrypted, and do not contain provider credentials. When you use AI, your chosen provider receives the question and any selected context you approve. Its policies and fees may apply. [Google ML Kit](https://developers.google.com/ml-kit/terms) runs the handwriting recognizer on-device and may collect SDK operational metrics. The APK includes notices for [Graphify](https://github.com/Graphify-Labs/graphify) and [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles); their components retain their original licenses.
 
 
-## Development update: 0.22.0
+## Development update: 0.23.6
+
+The private development build now shows a rotating loading animation while fetching the model list or waiting for an AI reply. In **Study and animation settings**, choose **Serious**, **Warm**, **Playful**, **Sarcastic**, or **Match personality**. The wording is generated locally from built-in phrases and uses no AI tokens. **Confetti when ready** is off by default and respects Android's animation setting.
+
+Since the 0.22.0 milestone:
+
+- The notebook library supports search and favorites. Notes can use an infinite canvas or fixed paper sheets, with ruled, dotted, grid, and blank backgrounds.
+- Paper row settings align typed notes and AI replies, and keep the full answer available when it exceeds the visible line limit.
+- Study packs and supported AI replies can run in the background, with notifications that reopen the original note.
+- Generated vector illustrations can play, pause, and scrub through continuous motion. The renderer checks that motion is playable; this is not a guarantee of physical accuracy.
+
+A fresh Android emulator test verified rotating loading text, the success burst, and that empty or cancelled model loads do not celebrate. The Galaxy was not tested for this update. **0.23.6 is a development milestone, not a new public APK.**
+
+## Earlier development update: 0.22.0
 
 - JSON backup now preserves study packs, answer versions, layouts, and ink references, and reads earlier backup versions. **Verify a backup file** checks a copy without replacing open notes.
 - Interrupted study builds can resume from validated stages already saved on the device. Force Stop still ends the running job; resume is offered after reopening the app.
